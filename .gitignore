@@ -1,0 +1,15 @@
+# Office temp files
+~$*
+*.tmp
+.~lock.*
+
+# Python
+__pycache__/
+*.pyc
+
+# OS cruft
+Thumbs.db
+.DS_Store
+
+# Build/scratch
+graphify-out/
